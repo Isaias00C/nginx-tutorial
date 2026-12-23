@@ -1,1 +1,6 @@
+# local configs
 .vscode
+
+package-lock.json
+
+node_modules

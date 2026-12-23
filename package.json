@@ -1,0 +1,14 @@
+{
+    "name": "nginx-studies",
+    "version": "1.0.0",
+    "description": "A Node.js application serving a static HTML file",
+    "main": "server.js",
+    "type": "module",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "author": "Isaias",
+    "dependencies": {
+        "express": "^4.17.1"
+    }
+}
